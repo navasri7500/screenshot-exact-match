@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio structure
+- Keep editable portfolio content in `src/components/portfolio/portfolio-data.ts` and its page sections in `Portfolio.tsx` so profile updates remain centralized and consistent.
